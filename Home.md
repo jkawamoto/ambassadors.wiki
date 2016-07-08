@@ -1,6 +1,6 @@
 Yet another [Ambassador pattern](https://docs.docker.com/engine/admin/ambassador_pattern_linking/) over SSH.
 
-![secure-link](img/secure-link.png)
+![secure-link](wiki/img/secure-link.png)
 
 
 Install
